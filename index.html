@@ -376,6 +376,46 @@ body[data-tab=carte] .mapwrap{height:calc(100vh - 110px);min-height:560px;grid-t
 .admrow .tag.adm{background:var(--rust);color:#fff}.admrow .tag.ban{background:#e74c3c;color:#fff}.admrow .tag.ok{background:#2f6b2f;color:#fff}
 .admrow .acts{display:flex;gap:6px;justify-content:flex-end}.admrow .acts button{min-height:32px;font-size:13px;padding:4px 10px}
 @media(max-width:1000px){.admstats{grid-template-columns:1fr 1fr}.admrow{grid-template-columns:1fr 1fr}.admhead{display:none}.admrow .acts{grid-column:1/-1;justify-content:flex-start}}
+.navcom{margin:4px 0 6px;padding:2px 4px 6px;border:1px solid color-mix(in srgb,#4aa3df 45%,var(--line));border-radius:10px;background:color-mix(in srgb,#4aa3df 8%,transparent)}
+.navcom h4{color:#6fb8ea!important}.navcom a[aria-current]{box-shadow:inset 3px 0 0 #4aa3df!important;color:#6fb8ea!important}
+.nie{display:inline-grid;place-items:center;width:26px;font-size:17px;font-style:normal}
+.navunread{background:#4aa3df!important;color:#fff!important;border-color:#4aa3df!important}.navunread[hidden]{display:none}
+.btnlink{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:8px 16px;border-radius:10px;background:var(--rust);color:#fff;font-weight:700;text-decoration:none}
+.btnlink{background:var(--rust)!important;color:#fff!important;border:0!important}.clanhero .btnlink{background:#4aa3df!important}
+.comgate{max-width:460px;display:flex;flex-direction:column;gap:8px}.comgate[hidden]{display:none}
+.chatwrap{display:grid;grid-template-columns:220px 1fr;gap:12px;height:calc(100vh - 210px);min-height:460px}.chatwrap[hidden]{display:none}
+.chatside{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:4px;overflow:auto}
+.chatside small{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--mut);margin-bottom:4px}
+.chatchan{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:8px;cursor:pointer;font-weight:700;color:var(--ink)}
+.chatchan:hover{background:var(--card2)}.chatchan.on{background:color-mix(in srgb,#4aa3df 18%,transparent);color:#6fb8ea}.chatchan:focus-visible{outline:2px solid #4aa3df}
+.chatchan i{margin-left:auto;width:8px;height:8px;border-radius:50%;background:#4aa3df}.chatchan i[hidden]{display:none}
+.chatclanlink{margin-top:auto;font-size:13px;color:var(--mut)}.chatclanlink[hidden]{display:none}
+.chatmain{background:var(--card);border:1px solid var(--line);border-radius:12px;display:flex;flex-direction:column;min-height:0}
+.chathead{display:flex;align-items:baseline;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line)}.chathead b{font:italic 800 20px/1.1 var(--disp);text-transform:uppercase}
+.chatlive{margin-left:auto;font-size:12px;color:#8ad13a;font-weight:700}.chatlive::before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:currentColor;margin-right:6px}.chatlive.off{color:var(--mut)}
+.chatlog{flex:1;overflow-y:auto;padding:10px 16px;display:flex;flex-direction:column;gap:2px}
+.chatmsg{display:grid;grid-template-columns:36px 1fr;gap:10px;padding:6px 8px;border-radius:8px;position:relative}.chatmsg:hover{background:var(--card2)}
+.chatmsg.cont{padding-top:0}.chatmsg.cont .chatav,.chatmsg.cont .chatmeta{visibility:hidden;height:0}
+.chatav{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;font-size:15px}
+.chatmeta{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.chatmeta b{font-weight:800}.chatmeta time{font-size:11.5px;color:var(--mut)}
+.chatt{font-size:10.5px;font-weight:800;padding:1px 6px;border-radius:4px;background:var(--card2);border:1px solid var(--line);color:var(--mut)}
+.chatt.adm{background:var(--rust);border-color:var(--rust);color:#fff}.chatt.chef{background:#d6960f;border-color:#d6960f;color:#1a1206}
+.chattxt{white-space:pre-wrap;word-break:break-word;line-height:1.4}.chatmsg.del .chattxt{font-style:italic;color:var(--mut)}
+.chatmsg.me .chatmeta b{color:#6fb8ea}
+.chatx{position:absolute;right:8px;top:6px;min-height:0;padding:2px 8px;font-size:12px;opacity:0}.chatmsg:hover .chatx,.chatx:focus{opacity:1}
+.chatday{align-self:center;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--mut);margin:10px 0 4px}
+.chatform{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--line)}.chatform input{flex:1}
+.chatnote{font-size:12px;margin:0 14px 10px}
+.chatempty{margin:auto;text-align:center;color:var(--mut)}
+.clangrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px;margin-top:10px}.clangrid .acccard{max-width:none}
+.clanhero{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.clanhero b{font:italic 800 30px/1.1 var(--disp);text-transform:uppercase}.clanhero p{margin:2px 0 0}.clanhero .btnlink{margin-left:auto;background:#4aa3df}
+.clantag{font:800 18px/1 var(--disp);padding:10px 12px;border-radius:10px;background:var(--rust);color:#fff;letter-spacing:1px}
+.clancode{display:flex;gap:8px;align-items:center}.clancode code{flex:1;font:800 26px/1 ui-monospace,monospace;letter-spacing:4px;padding:10px 14px;border-radius:10px;background:var(--card2);border:1px dashed var(--line);text-align:center}
+.clanmembers{display:flex;flex-direction:column;gap:6px}
+.clanm{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:6px 8px;border-radius:8px;background:var(--card2)}.clanm b{font-weight:800}.clanm .acts{margin-left:auto;display:flex;gap:4px}.clanm .acts button{min-height:28px;padding:2px 8px;font-size:12px}
+.clanlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}.clanlist>div{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px;display:flex;gap:8px;align-items:center}
+.clanlist .clantag{font-size:12px;padding:4px 6px}
+@media(max-width:820px){.chatwrap{grid-template-columns:1fr;height:auto}.chatside{flex-direction:row;flex-wrap:wrap}.chatlog{height:55vh}}
 .accseg{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 .accname{font:italic 800 26px/1.1 var(--disp);text-transform:uppercase}
 .accdanger{color:#ff6b6b;border-color:#e74c3c}
@@ -496,6 +536,8 @@ main{max-width:1180px}
 <div class="online" id="sPlayWrap" title="Joueurs Rob Run connectés en ce moment sur Steam, mis à jour chaque minute"><small>En jeu maintenant</small><i id="sPlay">–</i></div>
 <input id="qAll" type="search" placeholder="Chercher un objet, une clé…" aria-label="Chercher partout">
 <nav id="nav">
+<div class="navcom"><h4>Communauté</h4>
+<a href="#chat"><span class="ni nie" aria-hidden="true">💬</span>Chat<span class="n navunread" id="chatUnread" hidden></span></a><a href="#clan"><span class="ni nie" aria-hidden="true">🛡</span>Mon clan</a></div>
 <h4>Gagner de l'argent</h4>
 <a href="#accueil" data-i="gold_bar_1">Accueil</a><a href="#methodes" data-i="cash_1">Méthodes</a><a href="#objectif" data-i="romanov_r8">Objectif</a><a href="#production" data-i="bush_drugs_3">Production</a><a href="#minuteurs" data-i="police_radio_1">Wipe &amp; minuteurs</a><a href="#valeurs" data-i="gold_bar_1">Valeurs de revente</a><a href="#gains" data-i="cash_1">Gains et partage</a><a href="#flic" data-i="police_badge_3">Mode flic</a><a href="#collections" data-i="egg_faberge_1">Caisses de collection</a>
 <h4>Progression</h4>
@@ -780,6 +822,52 @@ main{max-width:1180px}
 <p class="mut">Ce qu'on garde : ton adresse e-mail (pour te connecter et récupérer ton mot de passe), ton pseudo et la date de création du compte. Le mot de passe est chiffré : personne ne peut le lire, pas même nous. Les autres joueurs ne voient que ton pseudo, jamais ton e-mail.</p>
 <p class="mut">Où : chez Supabase, sur des serveurs en Europe. Pas de pub, rien n'est vendu ni partagé. Tu peux tout effacer à tout moment avec « Supprimer mon compte » : c'est immédiat et définitif.</p>
 </div>
+</section>
+<section id="chat">
+<h2>Chat</h2>
+<div class="comgate card" hidden><b>Connecte-toi pour discuter</b><p class="mut">Le chat et les clans demandent un compte Magot gratuit.</p><a class="btnlink" href="#compte">Se connecter ou créer un compte</a></div>
+<div class="chatwrap" id="chatWrap" hidden>
+<aside class="chatside">
+<small>Canaux</small>
+<div id="chatChans"></div>
+<a href="#clan" class="chatclanlink" id="chatNoClan">+ Créer ou rejoindre un clan</a>
+</aside>
+<div class="chatmain">
+<div class="chathead"><b id="chatTitle"># général</b><span class="mut" id="chatSub">Tous les joueurs de Magot</span><span class="chatlive" id="chatLive">en direct</span></div>
+<div class="chatlog" id="chatLog" aria-live="polite"></div>
+<form class="chatform" id="chatForm"><input id="chatIn" maxlength="500" autocomplete="off" placeholder="Écris un message…" aria-label="Message"><button type="submit" id="chatSend">Envoyer</button></form>
+<p class="mut chatnote" id="chatNote">Reste correct : les admins peuvent effacer les messages et bannir. Messages gardés 30 jours.</p>
+</div>
+</div>
+</section>
+<section id="clan">
+<h2>Mon clan</h2>
+<div class="comgate card" hidden><b>Connecte-toi pour gérer ton clan</b><p class="mut">Le chat et les clans demandent un compte Magot gratuit.</p><a class="btnlink" href="#compte">Se connecter ou créer un compte</a></div>
+<div id="clanNone" hidden>
+<p class="mut">Un clan, c'est ton équipe : un chat privé rien que pour vous, et un code pour inviter tes potes. Un joueur ne peut être que dans un seul clan.</p>
+<div class="clangrid">
+<form class="card acccard" id="clanNew"><h3>Créer un clan</h3>
+<label><span>Nom du clan (3 à 24 caractères)</span><input id="clanNom" maxlength="24" required></label>
+<label><span>Tag (2 à 5 lettres ou chiffres, affiché devant les pseudos)</span><input id="clanTag" maxlength="5" required></label>
+<label><span>Description (facultatif)</span><input id="clanDesc" maxlength="200"></label>
+<button type="submit">Créer mon clan</button></form>
+<form class="card acccard" id="clanJoin"><h3>Rejoindre un clan</h3>
+<label><span>Code d'invitation (donné par un membre du clan)</span><input id="clanCode" maxlength="12" required autocomplete="off" style="text-transform:uppercase;letter-spacing:3px"></label>
+<button type="submit">Rejoindre</button></form>
+</div>
+<h3 style="margin-top:18px">Clans existants</h3><div id="clanList" class="clanlist"></div>
+</div>
+<div id="clanMine" hidden>
+<div class="card clanhero"><span class="clantag" id="clanMTag"></span><div><b id="clanMNom"></b><p class="mut" id="clanMDesc"></p></div><a class="btnlink" href="#chat" id="clanToChat">💬 Ouvrir le chat du clan</a></div>
+<div class="clangrid">
+<div class="card acccard"><h3>Inviter des joueurs</h3><p class="mut">Donne ce code à tes potes : ils le collent dans « Mon clan → Rejoindre ».</p>
+<div class="clancode"><code id="clanMCode">—</code><button type="button" class="alt" id="clanCopy">Copier</button></div>
+<button type="button" class="alt" id="clanReCode" hidden>Nouveau code (l'ancien ne marchera plus)</button></div>
+<div class="card acccard"><h3>Membres <span class="colnb" id="clanMN">0</span></h3><div id="clanMembers" class="clanmembers"></div>
+<button type="button" class="alt accdanger" id="clanLeave">Quitter le clan</button></div>
+</div>
+</div>
+<p id="clanMsg" class="accmsg" role="status"></p>
 </section>
 <section id="admin">
 <h2>Panneau admin</h2>
@@ -2387,7 +2475,7 @@ function renderCat(){const c=CATS.find(x=>x[0]===catSel),q=$('catQ').value.trim(
 $('catHome').append(...CATS.map(catCard));
 $('catNav').append(...CATS.map(c=>{const a=el('a',null,c[1]);a.href='#cat-'+c[0];a.dataset.i=c[2];return a}));
 
-const tabs=['admin','compte','collections','gains','flic','methodes','objectif','minuteurs','production','lenny','lieux','cles','vehicules','valeurs','strats','serveurs','carte','catalogue','accueil'];
+const tabs=['chat','clan','admin','compte','collections','gains','flic','methodes','objectif','minuteurs','production','lenny','lieux','cles','vehicules','valeurs','strats','serveurs','carte','catalogue','accueil'];
 /* Accueil : tuiles d'accès rapide + compteurs repris de la barre du haut */
 [['methodes','Méthodes','Les plus rentables','cash_1','gold_bar_1','drugs_1'],['objectif','Objectif','Ton plan de route','romanov_r8','home_2'],
  ['catalogue','Catalogue',CAT.length+' objets','gemstone_1','egg_faberge_1','vulture50_m1'],['carte','Carte','Clés et bâtiments','MAP'],
@@ -2552,11 +2640,12 @@ function setMode(m){mode=m;const up=m==='up';g('accTabIn').className=up?'alt':'o
   g('accPass').autocomplete=up?'new-password':'current-password';msg('')}
 async function refresh(){const {data}=await sb.auth.getSession();user=data.session&&data.session.user;
   const b=g('accBtn');b.classList.toggle('on',!!user);
-  if(!user){window.magotUser=null;g('admBtn').hidden=true;g('accTxt').textContent='Se connecter';if(!g('accNewPass').hidden)return;show('accOut');return}
+  if(!user){window.magotUser=null;document.dispatchEvent(new CustomEvent('magot-auth'));g('admBtn').hidden=true;g('accTxt').textContent='Se connecter';if(!g('accNewPass').hidden)return;show('accOut');return}
   let p=(user.user_metadata||{}).pseudo||'';try{const r=await sb.from('profiles').select('pseudo').eq('id',user.id).maybeSingle();if(r.data)p=r.data.pseudo}catch(e){}
   let role='membre',ban=false,raison='';try{const r=await sb.from('profiles').select('role,banni,banni_raison').eq('id',user.id).maybeSingle();if(r.data){role=r.data.role;ban=r.data.banni;raison=r.data.banni_raison||''}}catch(e){}
   window.magotUser={id:user.id,pseudo:p,role,banni:ban};g('accRole').hidden=role!=='admin';g('admBtn').hidden=role!=='admin';
   g('accBan').hidden=!ban;if(ban)g('accBan').textContent='Ton compte est banni'+(raison?' : '+raison:'.');
+  document.dispatchEvent(new CustomEvent('magot-auth'));
   g('accTxt').textContent=p||'Mon compte';g('accName').textContent=p||'—';g('accMailShow').textContent=user.email||'';if(g('accNewPass').hidden)show('accIn')}
 const fr=e=>{const m=(e&&e.message)||String(e);
   if(/Invalid login/i.test(m))return 'E-mail ou mot de passe incorrect.';
@@ -2614,12 +2703,101 @@ function admDraw(){const now=Date.now(),q=g('admQ').value.trim().toLowerCase(),f
 g('admQ').addEventListener('input',admDraw);g('admF').addEventListener('change',admDraw);g('admRe').onclick=admLoad;
 window.addEventListener('hashchange',admLoad);
 function start(){try{sb=window.supabase.createClient(SB_URL,SB_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}})}catch(e){g('accLoading').textContent='Serveur de comptes indisponible.';return}
-  wire();setMode('in');
+  window.magotSb=sb;wire();setMode('in');
   sb.auth.onAuthStateChange((ev)=>{if(ev==='PASSWORD_RECOVERY'){show('accNewPass');location.hash='#compte'}
     if(ev==='SIGNED_IN'&&/access_token|type=/.test(location.hash))location.hash='#compte';setTimeout(()=>refresh().then(admLoad),0)});
   refresh().then(admLoad)}
 const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js';s.onload=start;
 s.onerror=()=>{g('accLoading').textContent='Pas de connexion au serveur de comptes. Vérifie ta connexion internet.'};document.head.append(s);
+})();
+</script>
+<script>
+/* ===== Communauté : chat global + clans (Supabase) ===== */
+(function(){
+const g=id=>document.getElementById(id),mk=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const LANG=()=>document.documentElement.lang||'fr';
+let sb=null,me=null,myClan=null,canal=null,rt=null,ppl={},unread={},loaded=false;
+const key=c=>c||'g';
+const err=e=>{const m=(e&&e.message)||String(e);const T={'tu es deja dans un clan':'Tu es déjà dans un clan.','nom de clan deja pris':'Ce nom de clan est déjà pris.','tag deja pris':'Ce tag est déjà pris.','code invalide':'Code invalide : vérifie-le auprès de ton clan.','clan complet':'Ce clan est complet (50 membres).','compte banni':'Ton compte est banni.','reserve au chef':'Réservé au chef du clan.','reserve au chef et aux officiers':'Réservé au chef et aux officiers.','pas le droit':'Tu n\'as pas le droit de faire ça.'};
+  for(const k in T)if(m.includes(k))return T[k];if(/trop de messages/.test(m))return 'Doucement : trop de messages d\'un coup.';if(/check constraint|violates check/.test(m))return 'Valeur invalide : vérifie la longueur et les caractères.';if(/fetch|network/i.test(m))return 'Pas de connexion au serveur. Vérifie ta connexion internet.';return 'Erreur : '+m};
+const cm=(t,k)=>{const m=g('clanMsg');m.textContent=t||'';m.className='accmsg'+(k?' '+k:'')};
+const color=id=>{let h=0;for(const c of id)h=(h*31+c.charCodeAt(0))%360;return 'hsl('+h+' 55% 42%)'};
+async function people(ids){ids=[...new Set(ids)].filter(i=>!ppl[i]);if(!ids.length)return;
+  const [p,c]=await Promise.all([sb.from('profiles').select('id,pseudo,role').in('id',ids),sb.from('clan_membres').select('user_id,role,clans(tag)').in('user_id',ids)]);
+  (p.data||[]).forEach(x=>ppl[x.id]={pseudo:x.pseudo,admin:x.role==='admin'});(c.data||[]).forEach(x=>{if(ppl[x.user_id]){ppl[x.user_id].tag=x.clans&&x.clans.tag;ppl[x.user_id].chef=x.role==='chef'}});
+  ids.forEach(i=>{if(!ppl[i])ppl[i]={pseudo:'?'}})}
+function gate(){const on=!!me;document.querySelectorAll('.comgate').forEach(x=>x.hidden=on);g('chatWrap').hidden=!on;if(!on){g('clanNone').hidden=true;g('clanMine').hidden=true}}
+/* ---------- Clan ---------- */
+async function loadClan(){if(!me)return;const r=await sb.from('clan_membres').select('clan_id,role,clans(id,nom,tag,description)').eq('user_id',me.id).maybeSingle();
+  myClan=r.data&&r.data.clans?{...r.data.clans,role:r.data.role}:null;delete ppl[me.id];chans();if(location.hash==='#clan')drawClan()}
+async function drawClan(){if(!me)return;cm('');
+  if(!myClan){g('clanMine').hidden=true;g('clanNone').hidden=false;const r=await sb.from('clans').select('id,nom,tag,clan_membres(count)').order('created_at',{ascending:false}).limit(60);
+    const box=g('clanList');box.textContent='';const L=r.data||[];if(!L.length)box.append(mk('p','mut','Aucun clan pour l\'instant : crée le premier !'));
+    L.forEach(c=>{const d=mk('div');d.append(mk('span','clantag',c.tag),mk('b',null,c.nom),mk('span','mut',((c.clan_membres&&c.clan_membres[0]&&c.clan_membres[0].count)||0)+' membres'));box.append(d)});return}
+  g('clanNone').hidden=true;g('clanMine').hidden=false;g('clanMTag').textContent=myClan.tag;g('clanMNom').textContent=myClan.nom;g('clanMDesc').textContent=myClan.description||'';
+  const boss=myClan.role==='chef',off=boss||myClan.role==='officier';g('clanReCode').hidden=!off;
+  sb.rpc('code_de_mon_clan').then(r=>g('clanMCode').textContent=r.data||'—');
+  const r=await sb.from('clan_membres').select('user_id,role,joined_at').eq('clan_id',myClan.id).order('joined_at');const L=r.data||[];await people(L.map(x=>x.user_id));
+  g('clanMN').textContent=L.length;const box=g('clanMembers');box.textContent='';const rk={chef:0,officier:1,membre:2};
+  L.sort((a,b)=>rk[a.role]-rk[b.role]).forEach(m=>{const row=mk('div','clanm');row.append(mk('b',null,(ppl[m.user_id]||{}).pseudo||'?'));
+    row.append(mk('span','chatt'+(m.role==='chef'?' chef':''),m.role==='chef'?'Chef':m.role==='officier'?'Officier':'Membre'));
+    if(m.user_id===me.id)row.append(mk('span','mut','(toi)'));
+    if(boss&&m.user_id!==me.id){const a=mk('span','acts'),B=(t,act,q)=>{const b=mk('button','alt',t);b.type='button';b.onclick=async()=>{if(q&&!confirm(q))return;const x=await sb.rpc('gerer_membre',{cible:m.user_id,action:act});if(x.error)return cm(err(x.error),'err');Object.keys(ppl).forEach(k=>delete ppl[k]);await loadClan()};return b};
+      a.append(m.role==='officier'?B('Rétrograder','membre'):B('Officier','officier'),B('Nommer chef','chef','Donner le commandement du clan à '+((ppl[m.user_id]||{}).pseudo||'?')+' ? Tu deviendras officier.'),B('Exclure','exclure','Exclure '+((ppl[m.user_id]||{}).pseudo||'?')+' du clan ?'));a.lastChild.classList.add('accdanger');row.append(a)}
+    box.append(row)})}
+g('clanNew').addEventListener('submit',async e=>{e.preventDefault();const tag=g('clanTag').value.trim();if(!/^[A-Za-z0-9]{2,5}$/.test(tag))return cm('Tag invalide : 2 à 5 lettres ou chiffres, sans espace.','err');
+  const r=await sb.rpc('creer_clan',{p_nom:g('clanNom').value.trim(),p_tag:tag,p_description:g('clanDesc').value.trim()||null});if(r.error)return cm(err(r.error),'err');
+  g('clanNew').reset();await loadClan();cm('Clan créé ! Donne le code à tes potes pour qu\'ils te rejoignent.','ok')});
+g('clanJoin').addEventListener('submit',async e=>{e.preventDefault();const r=await sb.rpc('rejoindre_clan',{p_code:g('clanCode').value.trim()});if(r.error)return cm(err(r.error),'err');
+  g('clanJoin').reset();await loadClan();cm('Bienvenue dans le clan !','ok')});
+g('clanCopy').onclick=()=>{const c=g('clanMCode').textContent;navigator.clipboard&&navigator.clipboard.writeText(c).then(()=>cm('Code copié : '+c,'ok'),()=>cm('Copie impossible : recopie le code à la main.','err'))};
+g('clanReCode').onclick=async()=>{if(!confirm('Créer un nouveau code ? L\'ancien ne marchera plus.'))return;const r=await sb.rpc('changer_code_clan');if(r.error)return cm(err(r.error),'err');g('clanMCode').textContent=r.data;cm('Nouveau code créé.','ok')};
+g('clanLeave').onclick=async()=>{if(!confirm(myClan.role==='chef'?'Quitter le clan ? Le plus ancien officier (ou membre) deviendra chef. Si tu es seul, le clan sera supprimé.':'Quitter le clan ?'))return;
+  const r=await sb.rpc('quitter_clan');if(r.error)return cm(err(r.error),'err');if(canal)open(null);await loadClan();cm('Tu as quitté le clan.','ok')};
+g('clanToChat').onclick=()=>{setTimeout(()=>myClan&&open(myClan.id),0)};
+/* ---------- Chat ---------- */
+function chans(){const box=g('chatChans');box.textContent='';const L=[[null,'# général']];if(myClan)L.push([myClan.id,'# '+myClan.tag+' · clan']);
+  L.forEach(([id,t])=>{const b=mk('button','chatchan'+(id===canal?' on':''),t);b.type='button';const dot=mk('i');dot.hidden=!unread[key(id)];b.append(dot);b.onclick=()=>open(id);box.append(b)});
+  g('chatNoClan').hidden=!!myClan;if(canal&&(!myClan||myClan.id!==canal))open(null);badge()}
+function badge(){const n=Object.values(unread).reduce((a,b)=>a+b,0),u=g('chatUnread');u.hidden=!n;u.textContent=n>99?'99+':n}
+const fmtT=d=>new Date(d).toLocaleTimeString(LANG(),{hour:'2-digit',minute:'2-digit'}),dayK=d=>new Date(d).toDateString();
+let last=null;
+function row(m){const p=ppl[m.auteur]||{pseudo:'?'},log=g('chatLog');
+  if(!last||dayK(last.created_at)!==dayK(m.created_at)){const t=new Date(m.created_at),today=new Date().toDateString()===t.toDateString();log.append(mk('div','chatday',today?'Aujourd\'hui':t.toLocaleDateString(LANG(),{weekday:'long',day:'numeric',month:'long'})));last=null}
+  const cont=last&&last.auteur===m.auteur&&new Date(m.created_at)-new Date(last.created_at)<5*6e4;
+  const e=mk('div','chatmsg'+(cont?' cont':'')+(m.auteur===me.id?' me':'')+(m.supprime?' del':''));e.dataset.id=m.id;
+  const av=mk('span','chatav',(p.pseudo||'?')[0].toUpperCase());av.style.background=color(m.auteur);
+  const body=mk('div'),meta=mk('div','chatmeta');meta.append(mk('b',null,p.pseudo));if(p.tag)meta.append(mk('span','chatt','['+p.tag+']'));if(p.admin)meta.append(mk('span','chatt adm','Admin'));
+  const tm=mk('time',null,fmtT(m.created_at));tm.dateTime=m.created_at;meta.append(tm);
+  body.append(meta,mk('div','chattxt',m.supprime?'Message effacé':m.texte));e.append(av,body);
+  const mine=m.auteur===me.id,mod=window.magotUser&&window.magotUser.role==='admin',lead=m.clan_id&&myClan&&myClan.id===m.clan_id&&(myClan.role==='chef'||myClan.role==='officier');
+  if(!m.supprime&&(mine||mod||lead)){const x=mk('button','alt chatx','Effacer');x.type='button';x.onclick=async()=>{if(!confirm('Effacer ce message ?'))return;const r=await sb.rpc('effacer_message',{m:m.id});if(r.error)alert(err(r.error))};e.append(x)}
+  log.append(e);last=m}
+async function open(id){canal=id;unread[key(id)]=0;chans();g('chatTitle').textContent=id?'# '+myClan.tag+' · clan':'# général';g('chatSub').textContent=id?myClan.nom+' · privé, seulement les membres du clan':'Tous les joueurs de Magot';
+  const log=g('chatLog');log.textContent='';last=null;log.append(mk('div','chatempty','Chargement…'));
+  let q=sb.from('messages').select('id,clan_id,auteur,texte,supprime,created_at').order('created_at',{ascending:false}).limit(80);q=id?q.eq('clan_id',id):q.is('clan_id',null);
+  const r=await q;if(canal!==id)return;log.textContent='';if(r.error){log.append(mk('div','chatempty',err(r.error)));return}
+  const L=(r.data||[]).reverse();await people(L.map(m=>m.auteur));if(canal!==id)return;
+  if(!L.length)log.append(mk('div','chatempty',id?'Aucun message dans le canal du clan. Lance la discussion !':'Aucun message pour l\'instant. Dis bonjour !'));
+  L.forEach(row);log.scrollTop=log.scrollHeight;composer()}
+function composer(){const ban=window.magotUser&&window.magotUser.banni;g('chatIn').disabled=!!ban;g('chatSend').disabled=!!ban;g('chatIn').placeholder=ban?'Ton compte est banni : tu ne peux plus écrire.':'Écris un message…'}
+g('chatForm').addEventListener('submit',async e=>{e.preventDefault();const t=g('chatIn').value.trim();if(!t)return;g('chatSend').disabled=true;
+  const r=await sb.from('messages').insert({clan_id:canal,texte:t});g('chatSend').disabled=false;if(r.error){alert(err(r.error));return}g('chatIn').value='';g('chatIn').focus()});
+async function onMsg(p){const m=p.new;if(!m||!m.id)return;
+  if(p.eventType==='UPDATE'){const el=document.querySelector('.chatmsg[data-id="'+m.id+'"]');if(el&&m.supprime){el.classList.add('del');el.querySelector('.chattxt').textContent='Message effacé';const x=el.querySelector('.chatx');if(x)x.remove()}return}
+  if(p.eventType!=='INSERT')return;
+  if(key(m.clan_id)===key(canal)&&location.hash==='#chat'){await people([m.auteur]);const log=g('chatLog'),bottom=log.scrollHeight-log.scrollTop-log.clientHeight<80;const em=log.querySelector('.chatempty');if(em)em.remove();row(m);if(bottom||m.auteur===me.id)log.scrollTop=log.scrollHeight}
+  else if(m.auteur!==me.id){unread[key(m.clan_id)]=(unread[key(m.clan_id)]||0)+1;chans()}}
+function live(){if(rt){sb.removeChannel(rt);rt=null}if(!me)return;
+  rt=sb.channel('magot-com').on('postgres_changes',{event:'*',schema:'public',table:'messages'},onMsg)
+    .on('postgres_changes',{event:'*',schema:'public',table:'clan_membres'},p=>{const u=(p.new&&p.new.user_id)||(p.old&&p.old.user_id);Object.keys(ppl).forEach(k=>delete ppl[k]);if(u===me.id||!p.old||!p.old.user_id)loadClan();else if(location.hash==='#clan')drawClan()})
+    .subscribe(st=>{const l=g('chatLive');l.classList.toggle('off',st!=='SUBSCRIBED');l.textContent=st==='SUBSCRIBED'?'en direct':'reconnexion…'})}
+/* ---------- Démarrage ---------- */
+async function auth(){sb=window.magotSb;const u=window.magotUser;const was=me&&me.id;me=u?{id:u.id}:null;gate();
+  if(!me){myClan=null;canal=null;if(rt){sb&&sb.removeChannel(rt);rt=null}unread={};badge();return}
+  if(was!==me.id){ppl={};await loadClan();live();if(location.hash==='#chat')open(canal)}else composer()}
+document.addEventListener('magot-auth',auth);
+window.addEventListener('hashchange',()=>{if(!me)return;if(location.hash==='#chat'){open(canal)}else if(location.hash==='#clan')drawClan()});
 })();
 </script>
 <script>{const s=document.getElementById('langSel'),L=window.I18N_LANGS||{fr:'Français'};Object.entries(L).forEach(([k,v])=>{const o=document.createElement('option');o.value=k;o.textContent=v;s.append(o)});s.value=window.I18N_LANG||'fr';
