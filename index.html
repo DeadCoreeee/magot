@@ -347,12 +347,19 @@ body[data-tab=carte] .mapwrap{height:calc(100vh - 110px);min-height:560px;grid-t
 .langsel{display:flex;align-items:center;gap:8px;margin-bottom:8px}
 .langsel span{font-size:18px}
 .langsel select{flex:1;min-height:38px;font-size:14px}
+/* styles alternatifs (test) */
+#colBox.st-table .colgrid{grid-template-columns:1fr!important;gap:5px}
+#colBox.st-table .colhd{margin:4px 0 8px}#colBox.st-table .colhd b{font-size:22px}#colBox.st-table .coltop small{font-size:10px}#colBox.st-table .colcrate{margin-top:2px;gap:8px}#colBox.st-table .colcrate img{width:32px;height:32px}#colBox.st-table .colcrate b{font-size:13px}#colBox.st-table .colcrate span{font-size:11.5px;white-space:nowrap}#colBox.st-table .coltop{padding:4px 10px}#colBox.st-table .colit{padding:2px 6px 2px 2px;grid-template-columns:38px 1fr;gap:6px}#colBox.st-table .colit img{width:38px;height:38px}#colBox.st-table .colit span{font-size:12.5px;line-height:1.2}#colBox.st-table .colit small{font-size:11px}#colBox.st-table .colitems{gap:5px;padding:5px}#colBox.st-table .colft{padding:4px 12px}#colBox.st-table .colft b{font-size:16px}#colBox.st-table .colft span{font-size:11.5px}
+#colBox.st-table .colcard{display:grid;grid-template-columns:245px 1fr 130px;align-items:center;border-top:1px solid var(--line);border-left:4px solid var(--rc);border-radius:8px}
+#colBox.st-table .coltop{border:0;padding:6px 10px}#colBox.st-table .colcrate span{display:block}
+#colBox.st-table .colitems{flex-direction:row;flex-wrap:wrap}#colBox.st-table .colit{flex:1 1 150px;min-width:0}
+#colBox.st-table .colft{border:0;flex-direction:column;align-items:flex-end;gap:0}
 .colgrp{margin-bottom:26px}
 .colbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:4px 0 14px}
 .colbar input{flex:1 1 260px;min-height:44px}
 .colseg{display:grid;grid-template-columns:repeat(4,1fr);flex:0 1 520px}
 .colempty{display:none}
-@media(min-width:900px){#colBox.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}#colBox.cols3 .colgrid{grid-template-columns:1fr!important}#colBox.cols3 .colgrp{margin:0}#colBox.cols3 .colhd{position:sticky;top:0;z-index:2;background:var(--bg);padding:6px 0;margin-top:0}}
+@media(max-width:820px){#colBox.st-table .colcard{grid-template-columns:1fr}#colBox.st-table .colft{flex-direction:row;justify-content:space-between}}
 body[data-tab=collections] main{max-width:none!important;padding-left:18px;padding-right:18px}
 @media(min-width:1150px){.colgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .colcard[data-r=Uncommon],.colit[data-r=Uncommon]{--rc:#3c9a4a}.colcard[data-r=Epic],.colit[data-r=Epic]{--rc:#8a4fd6}.colcard[data-r=Legendary],.colit[data-r=Legendary]{--rc:#d6960f}.colit[data-r=Common]{--rc:#8a8172}.colit[data-r=Rare]{--rc:#2f7fd0}.colit[data-r=Exotic]{--rc:#d6334f}
@@ -694,7 +701,7 @@ main{max-width:1180px}
 <h2>Caisses de collection : ce qu'il y a dedans</h2>
 <p class="mut">Chaque caisse se fabrique à la Table de collections : tu y ranges un ensemble complet d'objets, et il devient une caisse qui vaut bien plus que les objets vendus un par un. Voici tous les ensembles possibles, de la caisse de base à la caisse unique.</p>
 <div class="colbar"><input id="colQ" type="search" placeholder="Chercher un objet dans les collections" aria-label="Chercher un objet dans les collections"><div class="seg colseg" id="colSeg"><button type="button" data-k="all" aria-pressed="true">Toutes</button><button type="button" data-k="Collection Crate" aria-pressed="false">De base</button><button type="button" data-k="Rare Collection Crate" aria-pressed="false">Rare</button><button type="button" data-k="Unique Collection Crate" aria-pressed="false">Unique</button></div></div>
-<div id="colBox"></div>
+<div id="colBox" class="st-table"></div>
 <p class="mut">Ensembles et prix : MetaForge.</p>
 </section>
 
@@ -2195,7 +2202,7 @@ const CARGO_IMG='https://static.metaforge.app/rob-run/odds/cargo/';const CARGOS=
    const ft=el('div','colft');ft.append(el('span',null,'Objets seuls : '+fmt(c[2])),el('b',null,'Gain +'+fmt(c[1]-c[2])));card.append(ft);
    grid.append(card)});
   g.dataset.k=rw;g.append(grid);box.append(g)});
- const seg=document.querySelectorAll('#colSeg button'),show=k=>{store.set('colK',k);seg.forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.k===k)));box.classList.toggle('cols3',k==='all');box.querySelectorAll('.colgrp').forEach(g=>g.hidden=k!=='all'&&g.dataset.k!==k)};
+ const seg=document.querySelectorAll('#colSeg button'),show=k=>{store.set('colK',k);seg.forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.k===k)));box.querySelectorAll('.colgrp').forEach(g=>g.hidden=k!=='all'&&g.dataset.k!==k)};
  const norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');$('colQ').addEventListener('input',()=>{const q=norm($('colQ').value.trim());box.querySelectorAll('.colcard').forEach(c=>c.hidden=!!q&&!norm(c.textContent).includes(q));box.querySelectorAll('.colgrp').forEach(g=>{const n=g.querySelectorAll('.colcard:not([hidden])').length;g.querySelector('.colnb').textContent=n;g.classList.toggle('colempty',!n)})});
  seg.forEach(x=>x.onclick=()=>show(x.dataset.k));show(store.get('colK','all'));}
 /* ===== Mode flic ===== */
