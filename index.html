@@ -352,6 +352,7 @@ body[data-tab=carte] .mapwrap{height:calc(100vh - 110px);min-height:560px;grid-t
 .colbar input{flex:1 1 260px;min-height:44px}
 .colseg{display:grid;grid-template-columns:repeat(4,1fr);flex:0 1 520px}
 .colempty{display:none}
+@media(min-width:900px){#colBox.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}#colBox.cols3 .colgrid{grid-template-columns:1fr!important}#colBox.cols3 .colgrp{margin:0}#colBox.cols3 .colhd{position:sticky;top:0;z-index:2;background:var(--bg);padding:6px 0;margin-top:0}}
 body[data-tab=collections] main{max-width:none!important;padding-left:18px;padding-right:18px}
 @media(min-width:1150px){.colgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .colcard[data-r=Uncommon],.colit[data-r=Uncommon]{--rc:#3c9a4a}.colcard[data-r=Epic],.colit[data-r=Epic]{--rc:#8a4fd6}.colcard[data-r=Legendary],.colit[data-r=Legendary]{--rc:#d6960f}.colit[data-r=Common]{--rc:#8a8172}.colit[data-r=Rare]{--rc:#2f7fd0}.colit[data-r=Exotic]{--rc:#d6334f}
@@ -2194,7 +2195,7 @@ const CARGO_IMG='https://static.metaforge.app/rob-run/odds/cargo/';const CARGOS=
    const ft=el('div','colft');ft.append(el('span',null,'Objets seuls : '+fmt(c[2])),el('b',null,'Gain +'+fmt(c[1]-c[2])));card.append(ft);
    grid.append(card)});
   g.dataset.k=rw;g.append(grid);box.append(g)});
- const seg=document.querySelectorAll('#colSeg button'),show=k=>{store.set('colK',k);seg.forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.k===k)));box.querySelectorAll('.colgrp').forEach(g=>g.hidden=k!=='all'&&g.dataset.k!==k)};
+ const seg=document.querySelectorAll('#colSeg button'),show=k=>{store.set('colK',k);seg.forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.k===k)));box.classList.toggle('cols3',k==='all');box.querySelectorAll('.colgrp').forEach(g=>g.hidden=k!=='all'&&g.dataset.k!==k)};
  const norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');$('colQ').addEventListener('input',()=>{const q=norm($('colQ').value.trim());box.querySelectorAll('.colcard').forEach(c=>c.hidden=!!q&&!norm(c.textContent).includes(q));box.querySelectorAll('.colgrp').forEach(g=>{const n=g.querySelectorAll('.colcard:not([hidden])').length;g.querySelector('.colnb').textContent=n;g.classList.toggle('colempty',!n)})});
  seg.forEach(x=>x.onclick=()=>show(x.dataset.k));show(store.get('colK','all'));}
 /* ===== Mode flic ===== */
