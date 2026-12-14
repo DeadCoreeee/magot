@@ -1,0 +1,29 @@
+name: Mise à jour joueurs et serveurs
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'   # toutes les 10 minutes (GitHub peut prendre un peu de retard)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/update-data.mjs
+      - name: Enregistrer si ça a changé
+        run: |
+          git config user.name "magot-bot"
+          git config user.email "magot-bot@users.noreply.github.com"
+          git add players.js servers.js
+          git diff --cached --quiet || (git commit -m "Mise à jour joueurs et serveurs" && git push)
